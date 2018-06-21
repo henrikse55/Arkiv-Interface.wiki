@@ -11,6 +11,7 @@
 * [Group Permissions]
 * [Column Definitions]
 * [Column Blacklist]
+* [Activity Logger]
 
 [//]: # (User category links)
 [Home]: https://github.com/henrikse55/Arkiv-Interface/wiki/home
@@ -23,5 +24,6 @@
 [Group Permissions]: https://github.com/henrikse55/Arkiv-Interface/wiki/ActiveDirectoryGroups
 [Column Definitions]: https://github.com/henrikse55/Arkiv-Interface/wiki/ColumnDef
 [Column Blacklist]: https://github.com/henrikse55/Arkiv-Interface/wiki/Blacklisting
+[Activity Logger]: https://github.com/henrikse55/Arkiv-Interface/wiki/Logger
 
 [//]: # (Developer category links)
