@@ -12,16 +12,16 @@
 * [Column Definitions]
 * [Column Blacklist]
 
-[User category links]
+[//]: # (User category links)
 [Home]: https://github.com/henrikse55/Arkiv-Interface/wiki/home
 [Basic Browsing]: https://github.com/henrikse55/Arkiv-Interface/wiki/browsing
 [Filtering]: https://github.com/henrikse55/Arkiv-Interface/wiki/filtering
 [Exporting Invoices]: https://github.com/henrikse55/Arkiv-Interface/wiki/export
 
-[Administrator category links]
+[//]: # (Administrator category links)
 [The Administrator Panel]: https://github.com/henrikse55/Arkiv-Interface/wiki/AdminPanel
 [Group Permissions]: https://github.com/henrikse55/Arkiv-Interface/wiki/ActiveDirectoryGroups
 [Column Definitions]: https://github.com/henrikse55/Arkiv-Interface/wiki/ColumnDef
 [Column Blacklist]: https://github.com/henrikse55/Arkiv-Interface/wiki/Blacklisting
 
-[Developer category links]
+[//]: # (Developer category links)
