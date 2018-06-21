@@ -13,8 +13,6 @@ For administrators
 * Accessing the administrator panel
 * The group permission system
 * Customizing column view
-* Adding column definitions
-* Hiding column from users view
 * Understanding the activity logger
 ***
 For Developers/Maintainers
